@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../bootstrap/bootstrap.min.css">
+    <style>
+        .corpo{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 5%;
+            padding: 3%;
+            background-color: rgba(177, 175, 175, 0.842);
+        }
+        .titulo{
+            font-size: xx-large;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- navegacao -->
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">boletim</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">aulas</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Mais..
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container">
+    
+    <div class="card">
+  <div class="card-header">
+    <h5>Pesquisa de Usuario</h5>
+  </div>
+
+  <div class="card-body">
+     <div class="row">
+      <div class="col-3"><button type="button" class="btn btn-success">Inserir Aluno</button></div>
+      <div class="col-6"><input type="search" class="form-control me-2" placeholder="pesquisar aluno"></div>
+      <div class="col-3"><a href="#" class="btn btn-primary">Pesquisar aluno</a></div>
+  </div>
+    </div>
+    </div>
+
+  <!-- inserir caixa-->
+  <div class="corpo">
+    <form class="row gz-3">
+        <label class="titulo">CADASTRO PESSOAS</label>
+      <div class="col-md-6">
+        <label for="inputEmail4" class="form-label">Nome</label>
+        <input type="text" class="form-control" placeholder="Digite Seu Nome Completo" aria-label="First name">
+      </div>
+      <div class="col-6">
+        <label for="inputPassword4" class="form-label">Password</label>
+        <input type="password" class="form-control" id="inputPassword4">
+      </div>
+      <div class="col-4">
+        <label for="inputAddress" class="form-label">Estado</label>
+        <input type="text" class="form-control" placeholder="Digite seu Estado" aria-label="State">
+      </div>
+      <div class="col-4">
+        <div class="col-md-6">
+          <label for="inputCity" class="form-label">Cidade</label>
+          <input type="text" class="form-control" id="inputCity">
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="col-md-6">
+            <label for="inputCity" class="form-label">Cep</label>
+            <input type="text" class="form-control" id="inputCity">
+            </div>
+          </div>
+          <div class="col-6">
+            <label for="inputAddress" class="form-label">Bairro</label>
+            <input type="text" class="form-control" id="inputAddress" placeholder="Digite seu Bairro">
+          </div>
+          <div class="col-6">
+            <label for="inputAddress2" class="form-label">Endereço</label>
+            <input type="text" class="form-control" id="inputAddress2" placeholder="Digite sua Rua">
+          </div>
+     
+      <div class="col-12">
+        <button type="submit" class="btn btn-primary">Sign in</button>
+      </div>
+      
+    </form>
+  </div>
+  <script src="./bootstrap/bootstrap.bundle.min.js"></script>
+  
+</body>
+</html>
